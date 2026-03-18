@@ -1,0 +1,10 @@
+# Build output
+build*/
+
+# vcpkg dependencies
+vcpkg_installed/
+
+# Visual Studio user files
+*.user
+*.vcxproj.filters
+*.vs/
